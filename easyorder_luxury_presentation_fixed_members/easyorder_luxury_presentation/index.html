@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyOrder Restaurant Management System | TEAM VOID</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="presentation-shell">
+    <div class="ambient ambient-gold"></div>
+    <div class="ambient ambient-burgundy"></div>
+
+    <header class="deck-header">
+      <img src="assets/uthm-logo.png" alt="UTHM Logo" class="uthm-logo" />
+      <div class="deck-meta">
+        <span>TEAM VOID</span>
+        <span>BIK 10403</span>
+      </div>
+    </header>
+
+    <main id="deck" class="deck">
+      <!-- Slide 1 -->
+      <section class="slide active cover-slide" data-title="Cover">
+        <div class="slide-inner cover-layout">
+          <div class="eyebrow">System Analysis and Design Project</div>
+          <h1>EasyOrder Restaurant Management System</h1>
+          <p class="hero-subtitle">A structured SAD solution for digital restaurant operations.</p>
+
+          <div class="cover-info glass-panel">
+            <div><strong>Course</strong><span>SYSTEM ANALYSIS AND DESIGN (BIK 10403)</span></div>
+            <div><strong>University</strong><span>Universiti Tun Hussein Onn Malaysia</span></div>
+            <div><strong>Lecturer</strong><span>Dr. Puan Hannani Binti Aman</span></div>
+            <div><strong>Group</strong><span>TEAM VOID</span></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Slide 2 -->
+      <section class="slide" data-title="Members">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">Team Introduction</span>
+            <h2>Group Members Profile</h2>
+            <p>Each member contributed to the analysis, diagrams, requirements, and final system design.</p>
+          </div>
+          <div class="profile-grid">
+            <article class="profile-card"><img src="assets/member3.jpg" alt="ANAS AWSAN" /><h3>ANAS AWSAN ABDULRAZZAQ MUSAED SALLAM</h3><p>AI250036</p></article>
+            <article class="profile-card"><img src="assets/member1.jpg" alt="MD JOWEL" /><h3>MD JOWEL</h3><p>AI250004</p></article>
+            <article class="profile-card"><img src="assets/member6.jpg" alt="AHMED NASHWAN" /><h3>AHMED NASHWAN AHMED AL-MASWARY</h3><p>AI250001</p></article>
+            <article class="profile-card"><img src="assets/member5.jpg" alt="ABDULMAJEED" /><h3>ABDULMAJEED ABDULLAH AHMED BA HADI</h3><p>AI250042</p></article>
+            <article class="profile-card"><img src="assets/member2.jpg" alt="ABDEREHMAN" /><h3>ABDEREHMAN IDRIS JEMAL</h3><p>AI250032</p></article>
+            <article class="profile-card"><img src="assets/member4.jpg" alt="DIPTO HOWLADER" /><h3>DIPTO HOWLADER</h3><p>AI250002</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3 -->
+      <section class="slide" data-title="Overview">
+        <div class="slide-inner split-layout">
+          <div>
+            <span class="eyebrow">Project Overview</span>
+            <h2>What is EasyOrder?</h2>
+            <p class="lead">EasyOrder is a Restaurant Management System designed for Ahmad Hadramawt Restoran Makanan Arab.</p>
+            <ul class="lux-list">
+              <li>Transforms manual restaurant operations into a digital workflow.</li>
+              <li>Supports QR table ordering, kitchen queue, delivery integration, payment, and admin analytics.</li>
+              <li>Gives management better visibility over orders, inventory, and daily performance.</li>
+            </ul>
+          </div>
+          <div class="system-orbit glass-panel">
+            <div class="center-node">EasyOrder</div>
+            <span>QR Ordering</span><span>Kitchen Queue</span><span>Delivery API</span><span>Payments</span><span>Analytics</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4 -->
+      <section class="slide" data-title="Problems">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">Current System Problem</span>
+            <h2>Manual Process Creates Operational Gaps</h2>
+          </div>
+          <div class="problem-grid">
+            <div class="problem-card">Paper-based orders</div>
+            <div class="problem-card">Verbal kitchen communication</div>
+            <div class="problem-card">Order mistakes during busy hours</div>
+            <div class="problem-card">No real-time menu availability</div>
+            <div class="problem-card">No GrabFood / Foodpanda integration</div>
+            <div class="problem-card">No automatic reports or analytics</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5 -->
+      <section class="slide" data-title="Objectives">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">Project Objectives</span>
+            <h2>What We Aim to Achieve</h2>
+          </div>
+          <div class="objective-grid">
+            <article><b>01</b><span>Analyze current manual processes</span></article>
+            <article><b>02</b><span>Define system requirements</span></article>
+            <article><b>03</b><span>Design QR-based table ordering</span></article>
+            <article><b>04</b><span>Improve kitchen order tracking</span></article>
+            <article><b>05</b><span>Integrate delivery orders</span></article>
+            <article><b>06</b><span>Provide admin analytics dashboard</span></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6 -->
+      <section class="slide" data-title="Scope">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">System Scope</span>
+            <h2>Clear Project Boundary</h2>
+          </div>
+          <div class="scope-layout">
+            <div class="scope-panel in-scope">
+              <h3>In Scope</h3>
+              <ul>
+                <li>Table Order & Recognition Module</li>
+                <li>Kitchen Management Module</li>
+                <li>Delivery Integration Module</li>
+                <li>Administration & Analytics Module</li>
+              </ul>
+            </div>
+            <div class="scope-panel out-scope">
+              <h3>Out of Scope</h3>
+              <ul>
+                <li>Human Resource Management</li>
+                <li>Procurement Management</li>
+                <li>Customer Loyalty Program</li>
+                <li>Advanced Table Reservation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 7 -->
+      <section class="slide" data-title="Actors">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">System Actors</span>
+            <h2>Who Interacts With EasyOrder?</h2>
+          </div>
+          <div class="actor-grid">
+            <div><strong>Dine-in Customer</strong><span>Scans QR and places orders</span></div>
+            <div><strong>Kitchen Staff</strong><span>Tracks and updates order status</span></div>
+            <div><strong>Cashier</strong><span>Handles billing and payment</span></div>
+            <div><strong>Admin / Manager</strong><span>Controls menu and reports</span></div>
+            <div><strong>External Delivery Staff</strong><span>Collects ready orders</span></div>
+            <div><strong>GrabFood / Foodpanda API</strong><span>Sends delivery orders</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 8 -->
+      <section class="slide" data-title="Hierarchy">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">System Function Modeling</span>
+            <h2>Functional Hierarchy Diagram</h2>
+            <p>The system is divided into four main modules, then decomposed into smaller sub-functions.</p>
+          </div>
+          <img class="diagram-img" src="assets/hierarchy.png" alt="Functional Hierarchy Diagram" />
+        </div>
+      </section>
+
+      <!-- Slide 9 -->
+      <section class="slide" data-title="Context">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">Structured Process and Logic</span>
+            <h2>Context Diagram</h2>
+            <p>EasyOrder is shown as one complete system with all external entities around its system boundary.</p>
+          </div>
+          <img class="diagram-img" src="assets/context-diagram.png" alt="Context Diagram" />
+        </div>
+      </section>
+
+      <!-- Slide 10 -->
+      <section class="slide" data-title="DFD Level 0">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">Data Flow Diagram</span>
+            <h2>DFD Level 0 — EasyOrder System</h2>
+            <p>Shows how main modules share data stores such as ORDER, MENU ITEM, PAYMENT, and DELIVERY ORDER.</p>
+          </div>
+          <img class="diagram-img" src="assets/dfd-level0.png" alt="DFD Level 0" />
+        </div>
+      </section>
+
+      <!-- Slide 11 -->
+      <section class="slide" data-title="Table Order DFD">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">DFD Level 1</span>
+            <h2>Table Order & Recognition Module</h2>
+            <p class="flow-text">QR Scan Request → Validate Table → Retrieve Menu → Create Order → Store New Order Record</p>
+          </div>
+          <img class="diagram-img" src="assets/dfd-table-order.png" alt="DFD Table Order and Recognition" />
+        </div>
+      </section>
+
+      <!-- Slide 12 -->
+      <section class="slide" data-title="Kitchen DFD">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">DFD Level 1</span>
+            <h2>Kitchen Management Module</h2>
+            <p>Kitchen staff receive new orders, view the queue, update status, and save updates back to ORDER.</p>
+          </div>
+          <img class="diagram-img" src="assets/dfd-kitchen.png" alt="DFD Kitchen Management" />
+        </div>
+      </section>
+
+      <!-- Slide 13 -->
+      <section class="slide" data-title="Delivery DFD">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">DFD Level 1</span>
+            <h2>Delivery Integration Module</h2>
+            <p class="flow-text">GrabFood/Foodpanda API → Receive Delivery Order → Route to Kitchen Queue → Notify Dispatch</p>
+          </div>
+          <img class="diagram-img" src="assets/dfd-delivery.png" alt="DFD Delivery Integration" />
+        </div>
+      </section>
+
+      <!-- Slide 14 -->
+      <section class="slide" data-title="Admin DFD">
+        <div class="slide-inner diagram-slide">
+          <div class="diagram-caption">
+            <span class="eyebrow">DFD Level 1</span>
+            <h2>Administration & Analytics Module</h2>
+            <p>Admin updates menu items, monitors inventory, and generates reports from order and payment records.</p>
+          </div>
+          <img class="diagram-img" src="assets/dfd-admin.png" alt="DFD Admin and Analytics" />
+        </div>
+      </section>
+
+      <!-- Slide 15 -->
+      <section class="slide" data-title="ERD">
+        <div class="slide-inner diagram-slide erd-layout">
+          <div class="diagram-caption">
+            <span class="eyebrow">Structured Data Modeling</span>
+            <h2>Entity Relationship Diagram</h2>
+            <p>Main entities: TABLE, ORDER, ORDER ITEM, MENU ITEM, DELIVERY ORDER, PAYMENT, STAFF, STAFF ROLE, ORDER STATUS.</p>
+          </div>
+          <img class="diagram-img" src="assets/erd.png" alt="Entity Relationship Diagram" />
+        </div>
+      </section>
+
+      <!-- Slide 16 -->
+      <section class="slide" data-title="Dictionary">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">Data Dictionary Summary</span>
+            <h2>Database Entities and Purpose</h2>
+          </div>
+          <div class="db-grid">
+            <div><b>TABLE</b><span>Stores restaurant table and QR code data.</span></div>
+            <div><b>ORDER</b><span>Stores dine-in and delivery order records.</span></div>
+            <div><b>ORDER ITEM</b><span>Stores items inside each order.</span></div>
+            <div><b>MENU ITEM</b><span>Stores menu details, price, and availability.</span></div>
+            <div><b>DELIVERY ORDER</b><span>Stores delivery platform order details.</span></div>
+            <div><b>PAYMENT</b><span>Stores payment method and amount.</span></div>
+            <div><b>STAFF</b><span>Stores employee account details.</span></div>
+            <div><b>STAFF ROLE</b><span>Stores staff role types.</span></div>
+            <div><b>ORDER STATUS</b><span>Stores order status reference values.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 17 -->
+      <section class="slide" data-title="NFR">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">Non-Functional Requirements</span>
+            <h2>Quality Attributes</h2>
+          </div>
+          <div class="nfr-grid">
+            <article><b>Usability</b><span>Easy for customers and staff.</span></article>
+            <article><b>Reliability</b><span>Accurate order processing.</span></article>
+            <article><b>Security</b><span>Protected staff and admin access.</span></article>
+            <article><b>Performance</b><span>Fast menu and order updates.</span></article>
+            <article><b>Maintainability</b><span>Organized code and data structure.</span></article>
+            <article><b>Scalability</b><span>Supports future restaurant growth.</span></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 18 -->
+      <section class="slide" data-title="Benefits">
+        <div class="slide-inner">
+          <div class="slide-heading">
+            <span class="eyebrow">Benefits</span>
+            <h2>Before vs After EasyOrder</h2>
+          </div>
+          <div class="before-after">
+            <div class="before-card">
+              <h3>Before</h3>
+              <p>Manual orders</p><p>Delays</p><p>No analytics</p><p>No delivery integration</p>
+            </div>
+            <div class="after-card">
+              <h3>After</h3>
+              <p>QR digital ordering</p><p>Real-time kitchen queue</p><p>Delivery integration</p><p>Automated reports</p><p>Better decision-making</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 19 -->
+      <section class="slide" data-title="Conclusion">
+        <div class="slide-inner split-layout">
+          <div>
+            <span class="eyebrow">Conclusion</span>
+            <h2>EasyOrder Provides a Complete SAD Solution</h2>
+            <ul class="lux-list">
+              <li>Solves manual restaurant operation issues.</li>
+              <li>Provides structured analysis and design.</li>
+              <li>Uses diagrams and ERD to support future implementation.</li>
+              <li>Demonstrates the full System Analysis and Design process.</li>
+            </ul>
+          </div>
+          <div class="final-metric glass-panel">
+            <span>Project Result</span>
+            <strong>Clear Requirements + Professional Models + Database Design</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 20 -->
+      <section class="slide thank-slide" data-title="Thank You">
+        <div class="slide-inner thanks-layout">
+          <span class="eyebrow">End of Presentation</span>
+          <h2>Thank You</h2>
+          <p>EasyOrder Restaurant Management System</p>
+          <div class="thanks-box glass-panel">
+            <strong>TEAM VOID</strong>
+            <span>Lecturer: Dr. Puan Hannani Binti Aman</span>
+            <span>Course: SYSTEM ANALYSIS AND DESIGN (BIK 10403)</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="controls">
+      <button id="prevBtn" aria-label="Previous slide">‹ Prev</button>
+      <div class="slide-status"><span id="slideNumber">01</span><span>/</span><span id="slideTotal">20</span></div>
+      <button id="nextBtn" aria-label="Next slide">Next ›</button>
+    </footer>
+    <div class="progress"><span id="progressBar"></span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
